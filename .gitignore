@@ -1,0 +1,5 @@
+node_modules/
+.DS_Store
+
+# NOTE: .env is intentionally committed for this test — it is the port-inference
+# signal (PORT=5000). Do not add .env to this ignore list.
